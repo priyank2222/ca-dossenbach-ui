@@ -1,0 +1,104 @@
+.about-hero {
+  padding: 120px 120px 120px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #8b8b84;
+  margin-bottom: 16px;
+}
+
+.about-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 82px;
+  font-weight: 400;
+  color: #4a4a45;
+  margin: 0 0 64px;
+}
+
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+
+.about-text p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #4a4a45;
+  margin-bottom: 28px;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.about-methods,
+.about-education {
+  padding: 120px 120px;
+  text-align: center;
+  border-top: 1px solid #eee;
+}
+
+
+.about-methods h2,
+.about-education h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 56px;
+  font-weight: 400;
+  color: #4a4a45;
+  margin-top: 12px;
+}
+
+
+.methods-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 64px;
+  margin-top: 64px;
+  text-align: left;
+}
+
+
+.method h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.method p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #4a4a45;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 64px;
+  margin-top: 64px;
+  text-align: center;
+}
+
+
+.education-grid h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 24px;
+}
+
+.education-grid p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #4a4a45;
+  margin-bottom: 16px;
+}

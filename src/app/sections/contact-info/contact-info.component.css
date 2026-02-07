@@ -1,0 +1,60 @@
+.contact-cta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 440px;
+}
+
+/* LEFT BLOCK */
+.cta-text {
+  background: #8f8f86;
+  color: #ffffff;
+
+  padding: 64px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.cta-text h2 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.cta-text p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+  color: #f0f0ee;
+}
+
+/* BUTTON */
+.cta-text button {
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+
+  padding: 14px 44px;
+  font-size: 13px;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.cta-text button:hover {
+  background: #ffffff;
+  color: #4a4a45;
+}
+
+/* RIGHT IMAGE */
+.cta-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

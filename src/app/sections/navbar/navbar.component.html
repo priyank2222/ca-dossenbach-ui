@@ -1,0 +1,52 @@
+<nav class="navbar">
+  <div class="navbar-inner">
+
+    <!-- LOGO -->
+    <div class="logo">ABC & Co.</div>
+
+    <!-- MENU -->
+    <div class="menu">
+
+      <a
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        Home
+      </a>
+
+      <a
+        routerLink="/about"
+        routerLinkActive="active"
+      >
+        About
+      </a>
+
+      <!-- SERVICES DROPDOWN -->
+      <div class="dropdown">
+        <!-- tabindex keeps dropdown open on click -->
+        <span class="dropdown-label" tabindex="0">
+          Services <span class="caret">▾</span>
+        </span>
+
+        <div class="dropdown-menu">
+          <a
+            *ngFor="let service of services"
+            [routerLink]="['/services', service.id]"
+            routerLinkActive="active"
+          >
+            {{ service.title }}
+          </a>
+        </div>
+      </div>
+
+      <a
+        routerLink="/contact"
+        routerLinkActive="active"
+      >
+        Contact
+      </a>
+
+    </div>
+  </div>
+</nav>

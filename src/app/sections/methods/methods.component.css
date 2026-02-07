@@ -1,0 +1,46 @@
+.qualifications {
+  background: #ffffff;
+  padding: 110px 0;
+  text-align: center;
+}
+
+
+/* Small uppercase label */
+.label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #6b6b65;
+  margin-bottom: 20px;
+}
+
+/* Main heading */
+.qualifications h2 {
+  font-size: 48px;
+  margin-bottom: 64px;
+}
+
+
+/* Grid layout */
+.qualifications-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 56px;
+}
+
+
+.item img {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 22px;
+}
+
+.item h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.item p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+

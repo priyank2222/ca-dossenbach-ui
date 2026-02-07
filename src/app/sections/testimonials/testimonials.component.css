@@ -1,0 +1,45 @@
+.testimonials {
+  background: #ffffff;
+  padding: 120px 0;
+  text-align: center;
+  border-top: 1px solid #eee;
+}
+
+/* Label */
+.label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #6b6b65;
+  margin-bottom: 16px;
+}
+
+/* Main heading */
+.testimonials h2 {
+  font-size: 52px;
+  margin-bottom: 64px;
+}
+
+/* Grid */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Individual testimonial */
+.testimonial {
+  text-align: left;
+}
+
+.testimonial h3 {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.testimonial p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #6b6b65;
+}

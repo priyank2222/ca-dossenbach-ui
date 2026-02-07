@@ -1,12 +1,17 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
+import { NavbarComponent } from './sections/navbar/navbar.component';
+import { FooterComponent } from './sections/footer/footer.component';
+
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  standalone: true,
+  imports: [
+    RouterOutlet,
+    NavbarComponent,
+    FooterComponent
+  ],
+  templateUrl: './app.component.html'
 })
-export class AppComponent {
-  title = 'ca-dossenbach-ui';
-}
+export class AppComponent {}

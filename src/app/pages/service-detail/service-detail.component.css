@@ -1,0 +1,169 @@
+/* =========================
+   SHARED CONTAINER
+========================= */
+.service-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =========================
+   SERVICE HEADER
+========================= */
+.service-detail {
+  padding: 96px 0 72px;
+  background: #faf9f7;
+}
+
+.service-header-center {
+  text-align: center;
+}
+
+.service-number {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #6b6b65;
+  margin-bottom: 12px;
+}
+
+.service-detail h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 64px;
+  font-weight: 400;
+  color: #4a4a45;
+  margin-bottom: 48px;
+}
+
+/* =========================
+   IMAGE + INTRO TEXT
+========================= */
+.service-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+
+  /* force readable alignment */
+  text-align: left;
+}
+
+.service-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.service-detail-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #6b6b65;
+}
+
+/* =========================
+   EXTRA DETAILS SECTION
+========================= */
+.service-extra {
+  padding: 72px 0;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #8b8b84;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.service-extra h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 44px;
+  font-weight: 400;
+  color: #4a4a45;
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.service-extra-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+
+  /* keep content readable */
+  text-align: left;
+}
+
+.service-extra h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 12px;
+  color: #4a4a45;
+}
+
+.service-extra p,
+.service-extra li {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #6b6b65;
+}
+
+.service-extra ul {
+  padding-left: 18px;
+}
+
+/* =========================
+   HOW WE HELP SECTION
+========================= */
+.service-help {
+  padding: 64px 0 96px;
+  border-top: 1px solid #eee;
+}
+
+.service-help-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+
+  /* readable alignment */
+  text-align: left;
+}
+
+.service-help h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 12px;
+  color: #4a4a45;
+}
+
+.service-help p,
+.service-help li {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #6b6b65;
+}
+
+.service-help ul {
+  padding-left: 18px;
+}
+
+/* =========================
+   OPTIONAL RESPONSIVE TWEAK
+========================= */
+@media (max-width: 900px) {
+  .service-detail-grid,
+  .service-extra-grid,
+  .service-help-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-detail h1 {
+    font-size: 48px;
+  }
+
+  .service-extra h2 {
+    font-size: 36px;
+  }
+}

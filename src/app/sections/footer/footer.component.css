@@ -1,0 +1,84 @@
+/* ===============================
+   Footer Wrapper
+================================ */
+.footer {
+  background-color: #4a4a45; /* dark olive-grey */
+  color: #f5f5f2;
+  padding: 120px 0;
+}
+
+/* ===============================
+   Footer Layout
+================================ */
+.footer-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 120px;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 120px;
+}
+
+/* ===============================
+   Brand Section
+================================ */
+.footer-brand h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 500;
+  color: #ffffff; /* FIX: strong contrast */
+  margin-bottom: 14px;
+  letter-spacing: 0.3px;
+}
+
+.footer-brand p {
+  font-size: 15px;
+  color: #d6d6d2;
+  line-height: 1.6;
+}
+
+/* ===============================
+   Footer Blocks (Office / Contacts)
+================================ */
+.footer-block h4 {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 16px;
+  color: #ffffff;
+}
+
+.footer-block p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #e0e0dc;
+}
+
+/* ===============================
+   Responsive (Tablet)
+================================ */
+@media (max-width: 1024px) {
+  .footer-inner {
+    padding: 0 60px;
+    gap: 60px;
+  }
+}
+
+/* ===============================
+   Responsive (Mobile)
+================================ */
+@media (max-width: 768px) {
+  .footer {
+    padding: 80px 0;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    padding: 0 32px;
+  }
+
+  .footer-brand h3 {
+    font-size: 32px;
+  }
+}

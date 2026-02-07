@@ -1,0 +1,91 @@
+.service-section {
+  background: #faf9f7;
+  padding: 140px 0;
+}
+
+/* Base layout */
+.service-wrapper {
+  max-width: 1400px;
+  margin: 0 auto 140px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+/* Reverse layout */
+.service-wrapper.reverse {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* IMAGE */
+.service-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* TEXT */
+.service-content {
+  padding: 0 120px;
+  text-align: center;
+}
+
+.service-number {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #6b6b65;
+  margin-bottom: 30px;
+}
+
+.service-content h2 {
+  font-size: 56px;
+  line-height: 1.15;
+  margin-bottom: 36px;
+}
+
+.service-description {
+  font-size: 16px;
+  color: #6b6b65;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.service-price {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+/* Button */
+.service-btn {
+  background: transparent;
+  border: 1px solid #4a4a45;
+  padding: 14px 44px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+/* =========================
+   ALTERNATING LAYOUT FIX
+========================= */
+
+/* Default order: TEXT LEFT | IMAGE RIGHT */
+.service-content {
+  order: 1;
+}
+
+.service-image {
+  order: 2;
+}
+
+/* Reversed order: IMAGE LEFT | TEXT RIGHT */
+.service-wrapper.reverse .service-content {
+  order: 2;
+}
+
+.service-wrapper.reverse .service-image {
+  order: 1;
+}
+
